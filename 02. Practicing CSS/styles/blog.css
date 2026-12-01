@@ -1,3 +1,12 @@
+header{
+    height: 400px;
+    background-image: url('homepage.png');
+    /* background-size: cover; */
+    background-size: 700px;
+    background-repeat: no-repeat;
+    color: rgb(230, 11, 40);
+}
+
 h1{
     font-size: 30px;
     text-decoration: overline;
@@ -11,4 +20,7 @@ h1{
     margin: 40px;
     border: 10px solid black;
     box-shadow: 10px 10px 20px 5px rgba(169, 20, 20, 0.75);
+}
+.amet{
+    border: 2px solid peru;
 }
