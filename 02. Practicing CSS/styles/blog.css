@@ -1,0 +1,14 @@
+h1{
+    font-size: 30px;
+    text-decoration: overline;
+    font-family: 'Courier New', Courier, monospace;
+}
+.second{
+    /* display: none; */
+    /* visibility: hidden; */
+}
+.blog{
+    margin: 40px;
+    border: 10px solid black;
+    box-shadow: 10px 10px 20px 5px rgba(169, 20, 20, 0.75);
+}
