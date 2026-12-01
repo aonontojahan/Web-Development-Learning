@@ -1,0 +1,10 @@
+.goal{
+    color: #c53a3a;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+}
+*{
+    margin: 30px;
+    padding: 20;
+    border: 2px solid #a21616;
+}
